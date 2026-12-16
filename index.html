@@ -54,7 +54,7 @@ a{color:#5600c8}a:hover{color:#3e0099}
 @keyframes mq-hl-sweep{0%{background-position:100% 0}55%,100%{background-position:0% 0}}
 @keyframes mq-hl-breathe{0%,100%{left:-4px;right:-4px;top:-4px;bottom:-4px}50%{left:-8px;right:-8px;top:-8px;bottom:-8px}}
 @keyframes mq-hl-fade{0%,100%{opacity:0}50%{opacity:.75}}
-@media (prefers-reduced-motion:reduce){.hl::before,.star,.ringspin,.marq,.orbit,.pulse,.drift{animation:none}.hl::after{background-size:100% 100%;background-position:0 0;animation:mq-hl-fade 4s ease-in-out infinite}.pcard,.pbtn{transition:none}}
+
 
 
 .sec{padding-block:clamp(64px,8vw,112px)}
@@ -137,22 +137,22 @@ footer .flink{padding:6px 0}
 .navbox .px{padding:12px}
 .navbox .pbtn{margin-top:8px;justify-content:center;min-height:48px!important}
 }
-@media (prefers-reduced-motion:reduce){.burger,.burger span{transition:none}}
+
 
 /* phone fixes: pills wrap inside their card, sticky hover removed on touch */
 .pill{white-space:normal;max-width:100%;line-height:1.35}
 .pcard:hover{transform:none;box-shadow:6px 6px 0 #dfdbff}
 @media (hover:hover){.pcard:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 #5600c8}}
 .pcard:active{transform:translate(2px,2px);box-shadow:3px 3px 0 #5600c8}
-@media (prefers-reduced-motion:reduce){.pcard:active{transform:none}}
+
 
 /* ---- highlight: a bright line dashes through right to left on hover / tap ---- */
-.hl::after{background:linear-gradient(100deg,transparent 0 44%,rgba(255,255,255,.18) 47%,var(--hlx,#ffffff) 49.5%,var(--hlx,#ffffff) 50.5%,rgba(255,255,255,.18) 53%,transparent 56%);background-size:260% 100%;background-position:0% 0;animation:none}
-@keyframes mq-hl-dash{from{background-position:0% 0}to{background-position:100% 0}}
+.hl::after{background:linear-gradient(100deg,transparent 0 44%,rgba(255,255,255,.18) 47%,var(--hlx,#ffffff) 49.5%,var(--hlx,#ffffff) 50.5%,rgba(255,255,255,.18) 53%,transparent 56%);background-size:260% 100%;background-position:100% 0;animation:none}
+@keyframes mq-hl-dash{from{background-position:100% 0}to{background-position:0% 0}}
 @media (hover:hover){.hl:hover::after{animation:mq-hl-dash .8s cubic-bezier(.55,0,.25,1) 1 both}}
 .hl:active::after{animation:mq-hl-dash .8s cubic-bezier(.55,0,.25,1) 1 both}
 @media (hover:none){.hl::after{animation:mq-hl-dash 4s cubic-bezier(.55,0,.25,1) infinite}}
-@media (prefers-reduced-motion:reduce){.hl::after,.hl:hover::after,.hl:active::after{animation:none!important}}
+
 
 /* ---- interaction states: hover (pointer devices), press (all devices), focus ---- */
 .pbtn svg{transition:transform .18s ease}
@@ -179,7 +179,7 @@ footer .flink{padding:6px 0}
 .hotline:active{transform:translate(2px,2px);box-shadow:none;background:#dfdbff;transition-duration:.05s}
 .pcard:active{transition-duration:.05s}
 .hotline:focus-visible,.logolink:focus-visible{outline:3px solid #5600c8;outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.pbtn svg,.nav,.flink,.logolink,.hotline{transition:none}.pbtn:hover svg{transform:none}}
+
 /* ---- type: normal sans display face instead of pixel font ---- */
 .px,.h2,.h3,.stepn,.pbtn{font-family:'Sora','Raleway',system-ui,sans-serif!important;font-synthesis:none;font-weight:700}
 .pbtn{font-size:16px!important;letter-spacing:0!important;text-transform:none!important;min-height:52px}
@@ -219,7 +219,7 @@ h1{font-size:40px!important}
 
 
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
 section[id]{scroll-margin-top:16px}
 #prog{position:fixed;left:0;top:0;height:4px;width:100%;background:#5600c8;transform-origin:0 50%;transform:scaleX(0);z-index:100;pointer-events:none}
 @keyframes mq-rise{from{opacity:0;translate:0 32px}to{opacity:1;translate:0 0}}
@@ -230,7 +230,7 @@ html.js .step::before{transform-origin:50% 0;transform:scaleY(0);transition:tran
 html.js .step.in::before{transform:scaleY(1)}
 html.js .step.in .stepn{animation:mq-pop .5s steps(5,end) var(--d,0s) both}
 .blob{translate:0 calc(var(--py,0) * -.12px)}
-@media (prefers-reduced-motion:reduce){html.js .rv:not(.in){opacity:1}html.js .rv.in{animation:none}html.js .step::before{transform:none;transition:none}html.js .step.in .stepn{animation:none}#prog{display:none}.blob{translate:none}}
+
 
 </style>
 </head>
@@ -349,7 +349,7 @@ html.js .step.in .stepn{animation:mq-pop .5s steps(5,end) var(--d,0s) both}
 </div></div></div></section>
 
 <section aria-hidden="true" style="border-block:2px solid #0f0034;background:#fcfc7c;padding:26px 0;overflow:hidden;margin-top:clamp(40px,5vw,64px)">
-<div class="marq px" style="font-size:clamp(65px,9.5vw,130px);line-height:1;text-transform:uppercase;white-space:nowrap"><span style="display:flex;align-items:center;gap:36px;padding-right:36px"><span style="color:#0f0034">Learn your way</span><svg class="star" aria-hidden="true" viewBox="0 0 11 10" fill="currentColor" shape-rendering="crispEdges" style="flex:none;width:.78em;height:.71em;color:#5600c8"><rect x="5" y="0" width="1" height="1"></rect><rect x="4" y="1" width="3" height="2"></rect><rect x="0" y="3" width="11" height="1"></rect><rect x="1" y="4" width="9" height="1"></rect><rect x="2" y="5" width="7" height="2"></rect><rect x="1" y="7" width="4" height="1"></rect><rect x="6" y="7" width="4" height="1"></rect><rect x="1" y="8" width="3" height="1"></rect><rect x="7" y="8" width="3" height="1"></rect><rect x="1" y="9" width="2" height="1"></rect><rect x="8" y="9" width="2" height="1"></rect></svg><span style="color:transparent;-webkit-text-stroke:2px #0f0034">Learn your way</span><svg class="star" aria-hidden="true" viewBox="0 0 11 10" fill="currentColor" shape-rendering="crispEdges" style="flex:none;width:.78em;height:.71em;color:#5600c8"><rect x="5" y="0" width="1" height="1"></rect><rect x="4" y="1" width="3" height="2"></rect><rect x="0" y="3" width="11" height="1"></rect><rect x="1" y="4" width="9" height="1"></rect><rect x="2" y="5" width="7" height="2"></rect><rect x="1" y="7" width="4" height="1"></rect><rect x="6" y="7" width="4" height="1"></rect><rect x="1" y="8" width="3" height="1"></rect><rect x="7" y="8" width="3" height="1"></rect><rect x="1" y="9" width="2" height="1"></rect><rect x="8" y="9" width="2" height="1"></rect></svg></span><span style="display:flex;align-items:center;gap:36px;padding-right:36px"><span style="color:#0f0034">Learn your way</span><svg class="star" aria-hidden="true" viewBox="0 0 11 10" fill="currentColor" shape-rendering="crispEdges" style="flex:none;width:.78em;height:.71em;color:#5600c8"><rect x="5" y="0" width="1" height="1"></rect><rect x="4" y="1" width="3" height="2"></rect><rect x="0" y="3" width="11" height="1"></rect><rect x="1" y="4" width="9" height="1"></rect><rect x="2" y="5" width="7" height="2"></rect><rect x="1" y="7" width="4" height="1"></rect><rect x="6" y="7" width="4" height="1"></rect><rect x="1" y="8" width="3" height="1"></rect><rect x="7" y="8" width="3" height="1"></rect><rect x="1" y="9" width="2" height="1"></rect><rect x="8" y="9" width="2" height="1"></rect></svg><span style="color:transparent;-webkit-text-stroke:2px #0f0034">Learn your way</span><svg class="star" aria-hidden="true" viewBox="0 0 11 10" fill="currentColor" shape-rendering="crispEdges" style="flex:none;width:.78em;height:.71em;color:#5600c8"><rect x="5" y="0" width="1" height="1"></rect><rect x="4" y="1" width="3" height="2"></rect><rect x="0" y="3" width="11" height="1"></rect><rect x="1" y="4" width="9" height="1"></rect><rect x="2" y="5" width="7" height="2"></rect><rect x="1" y="7" width="4" height="1"></rect><rect x="6" y="7" width="4" height="1"></rect><rect x="1" y="8" width="3" height="1"></rect><rect x="7" y="8" width="3" height="1"></rect><rect x="1" y="9" width="2" height="1"></rect><rect x="8" y="9" width="2" height="1"></rect></svg></span></div></section>
+<div class="marq px" style="font-size:clamp(65px,9.5vw,130px);line-height:1;text-transform:uppercase;white-space:nowrap"><span style="display:flex;align-items:center;gap:36px;padding-right:36px"><span style="color:#0f0034">Learn your way</span><svg class="star" aria-hidden="true" viewBox="0 0 11 10" fill="currentColor" shape-rendering="crispEdges" style="flex:none;width:.78em;height:.71em;color:#5600c8"><rect x="5" y="0" width="1" height="1"></rect><rect x="4" y="1" width="3" height="2"></rect><rect x="0" y="3" width="11" height="1"></rect><rect x="1" y="4" width="9" height="1"></rect><rect x="2" y="5" width="7" height="2"></rect><rect x="1" y="7" width="4" height="1"></rect><rect x="6" y="7" width="4" height="1"></rect><rect x="1" y="8" width="3" height="1"></rect><rect x="7" y="8" width="3" height="1"></rect><rect x="1" y="9" width="2" height="1"></rect><rect x="8" y="9" width="2" height="1"></rect></svg><span style="color:#5600c8">Learn your way</span><svg class="star" aria-hidden="true" viewBox="0 0 11 10" fill="currentColor" shape-rendering="crispEdges" style="flex:none;width:.78em;height:.71em;color:#5600c8"><rect x="5" y="0" width="1" height="1"></rect><rect x="4" y="1" width="3" height="2"></rect><rect x="0" y="3" width="11" height="1"></rect><rect x="1" y="4" width="9" height="1"></rect><rect x="2" y="5" width="7" height="2"></rect><rect x="1" y="7" width="4" height="1"></rect><rect x="6" y="7" width="4" height="1"></rect><rect x="1" y="8" width="3" height="1"></rect><rect x="7" y="8" width="3" height="1"></rect><rect x="1" y="9" width="2" height="1"></rect><rect x="8" y="9" width="2" height="1"></rect></svg></span><span style="display:flex;align-items:center;gap:36px;padding-right:36px"><span style="color:#0f0034">Learn your way</span><svg class="star" aria-hidden="true" viewBox="0 0 11 10" fill="currentColor" shape-rendering="crispEdges" style="flex:none;width:.78em;height:.71em;color:#5600c8"><rect x="5" y="0" width="1" height="1"></rect><rect x="4" y="1" width="3" height="2"></rect><rect x="0" y="3" width="11" height="1"></rect><rect x="1" y="4" width="9" height="1"></rect><rect x="2" y="5" width="7" height="2"></rect><rect x="1" y="7" width="4" height="1"></rect><rect x="6" y="7" width="4" height="1"></rect><rect x="1" y="8" width="3" height="1"></rect><rect x="7" y="8" width="3" height="1"></rect><rect x="1" y="9" width="2" height="1"></rect><rect x="8" y="9" width="2" height="1"></rect></svg><span style="color:#5600c8">Learn your way</span><svg class="star" aria-hidden="true" viewBox="0 0 11 10" fill="currentColor" shape-rendering="crispEdges" style="flex:none;width:.78em;height:.71em;color:#5600c8"><rect x="5" y="0" width="1" height="1"></rect><rect x="4" y="1" width="3" height="2"></rect><rect x="0" y="3" width="11" height="1"></rect><rect x="1" y="4" width="9" height="1"></rect><rect x="2" y="5" width="7" height="2"></rect><rect x="1" y="7" width="4" height="1"></rect><rect x="6" y="7" width="4" height="1"></rect><rect x="1" y="8" width="3" height="1"></rect><rect x="7" y="8" width="3" height="1"></rect><rect x="1" y="9" width="2" height="1"></rect><rect x="8" y="9" width="2" height="1"></rect></svg></span></div></section>
 
 <section id="about" class="wrap sec">
 <p class="eyebrow">[ about us ]</p><h2 class="h2" style="margin-top:14px">About <span class="hl">us</span></h2><p class="lede" style="margin-top:20px">Explore the vision, development team, and mission of Mentiq Personalized AI Learning Agent.</p>
@@ -402,7 +402,7 @@ html.js .step.in .stepn{animation:mq-pop .5s steps(5,end) var(--d,0s) both}
 
 (function(){
 var d=document,root=d.documentElement;
-var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var reduce=false;
 var bar=d.getElementById('prog');
 [].forEach.call(d.querySelectorAll('.navbox a'),function(a){a.addEventListener('click',function(){var t=d.getElementById('navt');if(t)t.checked=false;});});
 var ticking=false;
