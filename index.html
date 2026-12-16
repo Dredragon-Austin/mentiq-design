@@ -80,6 +80,13 @@ a{color:#5600c8}a:hover{color:#3e0099}
 @media (max-width:900px){.split{grid-template-columns:minmax(0,1fr)}.sticky{position:static}.bento>*{grid-column:1/-1!important}.hero-r{flex-basis:100%!important}}
 @media (max-width:560px){.step{grid-template-columns:48px minmax(0,1fr);gap:16px}.stepn{width:48px;height:48px;font-size:30px}.step::before{left:23px;top:48px}}
 
+/* phone fixes: pills wrap inside their card, sticky hover removed on touch */
+.pill{white-space:normal;max-width:100%;line-height:1.35}
+.pcard:hover{transform:none;box-shadow:6px 6px 0 #dfdbff}
+@media (hover:hover){.pcard:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 #5600c8}}
+.pcard:active{transform:translate(2px,2px);box-shadow:3px 3px 0 #5600c8}
+@media (prefers-reduced-motion:reduce){.pcard:active{transform:none}}
+
 /* ---- highlight: a bright line dashes through right to left on hover / tap ---- */
 .hl::after{background:linear-gradient(100deg,transparent 0 44%,rgba(255,255,255,.18) 47%,var(--hlx,#ffffff) 49.5%,var(--hlx,#ffffff) 50.5%,rgba(255,255,255,.18) 53%,transparent 56%);background-size:260% 100%;background-position:0% 0;animation:none}
 @keyframes mq-hl-dash{from{background-position:0% 0}to{background-position:100% 0}}
